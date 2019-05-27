@@ -1,8 +1,8 @@
 # x11vnc-assistant
 
-**Дистанционный помощник**
+![x11vnc Logo](https://github.com/mr-GreyWolf/x11vnc-assistant/blob/master/icons/x11vnc24.png)
 
-![x11vnc Logo](/icons/x11vnc24.png)
+**Дистанционный помощник**
 
 Данное решение позволяет пользователю самостоятельно разрешить/запретить доступ к своей сессии на сервере; для доступа используется сервер [x11vnc](http://www.karlrunge.com/x11vnc/), который запускается от имени текущего пользователя. 
 
@@ -41,3 +41,4 @@ password=ask
 prog "=  Дистанционный помощник" /opt/x11vnc-assistant/icons/x11vnc.ico /opt/x11vnc-assistant/x11vnc-assistant.py
 ```
 
+[Домашняя страница проекта](https://wiki.yola.ru/x11vnc:assistant)
